@@ -1,3 +1,8 @@
+# 2.1.9 - Valheim 1.0.32 Update & Dependency Alignment
+* **Dependency & Engine Alignment**:
+  * Updated internalized dependency `Vapok.Valheim.Common` to 3.1032.1.
+  * Updated `JotunnLib` to 2.30.3 and aligned game assembly references to Valheim 1.0.32.
+
 # 2.1.8 - Valheim 1.0.30 Update & Starting Kit Fix
 * **Valheim 1.0.30 `SoftReference<T>.name` Fix (`SpawnPointGenerator.cs`)**:
   * Fixed `MissingMethodException: Method not found: string SoftReferenceableAssets.SoftReference'1.get_Name()` in `SpawnPointGenerator.GetSpecialPois()` caused by Valheim 1.0.30 renaming `SoftReference<T>.Name` to lowercase `SoftReference<T>.name`.
